@@ -16,7 +16,7 @@ The image can be flashed to the controller using just a web-based [ESPWebTool](h
 1. Select the downloaded image file and start flashing by clicking Program
 1. Wait until the upload is finished
 1. Disconnect the board from the computer and connect it to a [power supply](https://github.com/pink0D/CameraBrick/wiki/Powering-options)
-1. Connecto to the CameraBrick using a smartphone ([wiki](https://github.com/pink0D/CameraBrick/wiki/Using-the-CameraBrick))
+1. Connect to the CameraBrick using a smartphone: [wiki](https://github.com/pink0D/CameraBrick/wiki/Using-the-CameraBrick)
 
 If you cannot see a COM-port after connecting ESP32 to computer's USB port, make sure device drivers are installed. Some systems may require manual installation: [ESP32CAM drivers](https://github.com/pink0D/GeekShield/wiki/Uploading-sketches) and [TimerCam drivers](https://docs.m5stack.com/en/unit/timercam_f)
 
