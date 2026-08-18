@@ -24,7 +24,7 @@ M5Stack Cameras need to be reset in download mode
 
 
 <img alt="download mode" src="https://github.com/user-attachments/assets/4ad07de3-bfa3-4067-8154-0052b285286d" />
-<img width="1000" height="670" alt="image" src="https://github.com/user-attachments/assets/ef0ce159-2643-4391-980b-e2db3b5eb2fc" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/ef0ce159-2643-4391-980b-e2db3b5eb2fc" />
 
 
 
