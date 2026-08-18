@@ -14,6 +14,7 @@ The image can be flashed to the controller using just a web-based [ESPWebTool](h
 1. Click Connect and select the port which the board is connected to
 1. Leave just one row in the partition table so the configuration matches the screenshot (the offset must be set to 0)
 1. Select the downloaded image file and start flashing by clicking Program
+1. Wait until the upload is finished
 1. Disconnect the board from the computer and connect it to a [power supply](https://github.com/pink0D/CameraBrick/wiki/Powering-options)
 1. Connecto to the CameraBrick using a smartphone ([wiki](https://github.com/pink0D/CameraBrick/wiki/Using-the-CameraBrick))
 
