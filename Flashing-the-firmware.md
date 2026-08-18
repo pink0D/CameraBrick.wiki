@@ -10,7 +10,7 @@ The image can be flashed to the controller using just a web-based [ESPWebTool](h
 
 1. Connect the ESP32 directly to the computer's USB port. Avoid USB hubs since they might cause uploading issues
 1. For M5Stack Cameras, click and hold the reset button for 2 seconds
-1. Click the settings icon under the Connect button and make sure the baud rate is set to 115200 (for ESP32CAM or M5Stack Timer Camera) or 921600 (for M5Stack Atom Camera)
+1. Click the settings icon under the Connect button and make sure the baud rate is set to 115200 (for ESP32CAM and for M5Stack Timer Camera) or 921600 (for M5Stack Atom Camera)
 1. Click Connect and select the port which the board is connected to
 1. Leave just one row in the partition table so the configuration matches the screenshot (the offset must be set to 0)
 1. Select the downloaded image file and start flashing by clicking Program
