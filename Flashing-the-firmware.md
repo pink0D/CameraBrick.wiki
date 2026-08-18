@@ -21,12 +21,12 @@ If you cannot see a COM-port after connecting ESP32 to computer's USB port, make
 
 M5Stack Atom Camera needs to be reset in download mode
 
-<img width="324" height="299" alt="download mode" src="https://github.com/user-attachments/assets/4ad07de3-bfa3-4067-8154-0052b285286d" />
+<img alt="download mode" src="https://github.com/user-attachments/assets/4ad07de3-bfa3-4067-8154-0052b285286d" />
 
-<img width="1204" height="967" alt="image" src="https://github.com/user-attachments/assets/368c857e-096e-460d-8f95-7090d5a58f36" />
+<img alt="image" src="https://github.com/user-attachments/assets/368c857e-096e-460d-8f95-7090d5a58f36" />
 
-<img width="1204" height="968" alt="image" src="https://github.com/user-attachments/assets/217db0e9-5129-4c52-be59-1f33daaef20d" />
+<img alt="image" src="https://github.com/user-attachments/assets/217db0e9-5129-4c52-be59-1f33daaef20d" />
 
-<img width="1204" height="968" alt="image" src="https://github.com/user-attachments/assets/7a047047-ecdc-4164-9e23-4b9c71c43412" />
+<img alt="image" src="https://github.com/user-attachments/assets/7a047047-ecdc-4164-9e23-4b9c71c43412" />
 
 
