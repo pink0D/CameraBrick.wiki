@@ -1,4 +1,4 @@
-# Download prebuilt firmware
+# Download firmware
 
 Images can be downloaded from [CameraBrick releases](https://github.com/pink0D/CameraBrick/releases)
 
