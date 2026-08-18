@@ -6,7 +6,7 @@ Connect camera module directly to a powerbank
 
 # Option 2: voltage regulator with USB output
 
-Wire Power Functions cable to a voltage regulator with USB port output, then power the camera module by USB cable. The voltage coming from the Mould King port (7.4V) needs to be within the voltage regulator's input voltage range.
+Wire Power Functions cable (GND and 9V) to a voltage regulator with USB port output, then power the camera module by USB cable. The voltage coming from the Mould King port (7.4V) needs to be within the voltage regulator's input voltage range.
 
 If screw terminals are used to connect the power cable, using wire lugs is highly recommened to avoid damaging the wires.
 
