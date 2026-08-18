@@ -27,6 +27,7 @@ M5Stack Atom Camera needs to be reset in download mode
 
 <img alt="image" src="https://github.com/user-attachments/assets/217db0e9-5129-4c52-be59-1f33daaef20d" />
 
-<img alt="image" src="https://github.com/user-attachments/assets/7a047047-ecdc-4164-9e23-4b9c71c43412" />
+<img alt="image" src="https://github.com/user-attachments/assets/34348e3b-a6f7-40e9-a88f-ce439fde3167" />
+
 
 
