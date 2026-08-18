@@ -10,9 +10,9 @@ Wire Power Functions cable to a voltage regulator with USB port output, then pow
 
 If screw terminals are used to connect the power cable, using wire lugs is highly recommened to avoid damaging the wires.
 
-**Carefully review the pinout both for Power Functions cable and for the voltage regulator**
+**Carefully review the pinout both for Power Functions cable and for the voltage regulator!**
 
-**Make sure all electical modules are safely insulated**
+**Make sure all electical modules are safely insulated!**
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/709f8914-3d04-4818-8853-3b4e4559dede" />
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/6e9cd8b0-7de9-4a6f-a99a-4b94673b80b6" />
