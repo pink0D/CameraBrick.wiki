@@ -10,7 +10,9 @@ Wire Power Functions cable to a voltage regulator with USB port output, then pow
 
 If screw terminals are used to connect the power cable, using wire lugs is highly recommened to avoid damaging the wires.
 
-**Carefully review the pinout both for Power Functions cable and for the voltage regulator!** The outer wires are 0V ("GND" or "-") and 9V ("+")
+**Carefully review the pinout both for Power Functions cable and for the voltage regulator!** 
+
+The outer wires are 0V ("GND" or "-") and 9V ("+")
 
 **Make sure all electical modules are safely insulated!**
 
