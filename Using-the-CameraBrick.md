@@ -22,4 +22,4 @@ Mould King remote control is activated when specific module type is selected in 
 
 # Gamepad connection
 
-Bluetooth connection between the gamepad and the smartphone need to be established before camera app is started. The red arrows icon indicates that the app cannot get gamepad data. After the gamepad data becomes available, the icon turns green. Most mobile browsers require the user to click gamepad's buttons or tap the screen several times before the app can start getting the data. Be careful not to tap the stop video button because gamepad connection is reset when video is not playing.
+Bluetooth connection between the gamepad and the smartphone needs to be established before camera app is started. The red arrows icon indicates that the app cannot get gamepad data. After the gamepad data becomes available, the icon turns green. Most mobile browsers require the user to click gamepad's buttons or tap the screen several times before the app can start getting the data. Be careful not to tap the stop video button because gamepad connection is reset when video is not playing.
